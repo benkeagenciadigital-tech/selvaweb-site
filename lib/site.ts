@@ -17,10 +17,10 @@ export const site = {
   email: "atendimento@selvaweb.com.br",
   phone: "+55 54 99707-6601",
   whatsapp: {
-    label: "Falar com a Jéssica da SELVA",
+    label: "Falar com a SELVA",
     href:
       "https://wa.me/5554997076601?text=" +
-      encodeURIComponent("Oi Jéssica! Vim pelo site da SELVA e quero meu site."),
+      encodeURIComponent("Olá! Vim pelo site da SELVA e quero meu site."),
   },
   location: "Itajaí — Santa Catarina · Atendimento em todo o Brasil",
   socials: [
