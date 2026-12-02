@@ -66,6 +66,16 @@ export default function Footer() {
                 {site.email}
               </a>
             </li>
+            <li>
+              <a
+                href={site.whatsapp.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm text-lime transition-colors hover:text-lime-bright"
+              >
+                {site.whatsapp.label} ↗
+              </a>
+            </li>
             {site.socials.map((s) => (
               <li key={s.label}>
                 <a
