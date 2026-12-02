@@ -15,7 +15,13 @@ export const site = {
     "A SELVA cria sites com cara de premium para pequenos e médios negócios — layout do seu jeito, entrega expressa e preço que não assusta.",
   url: "https://www.selvaweb.com.br",
   email: "atendimento@selvaweb.com.br",
-  phone: "+55 11 0000-0000",
+  phone: "+55 54 99438-4256",
+  whatsapp: {
+    label: "Falar com Bruno",
+    href:
+      "https://wa.me/5554994384256?text=" +
+      encodeURIComponent("Oi Bruno! Vim pelo site da SELVA e quero meu site."),
+  },
   location: "Itajaí — Santa Catarina · Atendimento em todo o Brasil",
   socials: [
     { label: "Instagram", href: "https://instagram.com" },
