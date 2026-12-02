@@ -19,8 +19,6 @@ export const site = {
   location: "Itajaí — Santa Catarina · Atendimento em todo o Brasil",
   socials: [
     { label: "Instagram", href: "https://instagram.com" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
-    { label: "Behance", href: "https://behance.net" },
   ],
 } as const;
 
