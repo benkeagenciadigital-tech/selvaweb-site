@@ -55,7 +55,7 @@ export default function ContactPage() {
                   <p className="mono-label text-[10px] text-signal-dim">E-mail</p>
                   <a
                     href={`mailto:${site.email}`}
-                    className="display text-2xl text-mist transition-colors hover:text-lime"
+                    className="display break-words text-lg text-mist transition-colors hover:text-lime sm:text-2xl"
                   >
                     {site.email}
                   </a>
