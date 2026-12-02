@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import PantherMark from "./PantherMark";
+import WhatsAppIcon from "./WhatsAppIcon";
 import { nav, site } from "@/lib/site";
 
 export default function Footer() {
@@ -71,9 +72,10 @@ export default function Footer() {
                 href={site.whatsapp.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm text-lime transition-colors hover:text-lime-bright"
+                className="inline-flex items-center gap-2 text-sm text-lime transition-colors hover:text-lime-bright"
               >
-                {site.whatsapp.label} ↗
+                <WhatsAppIcon className="h-4 w-4 shrink-0" />
+                {site.whatsapp.label}
               </a>
             </li>
             {site.socials.map((s) => (
