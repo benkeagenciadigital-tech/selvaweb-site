@@ -24,7 +24,7 @@ export const site = {
   },
   location: "Itajaí — Santa Catarina · Atendimento em todo o Brasil",
   socials: [
-    { label: "Instagram", href: "https://instagram.com" },
+    { label: "Instagram", href: "https://www.instagram.com/selvawebsites/" },
   ],
 } as const;
 
