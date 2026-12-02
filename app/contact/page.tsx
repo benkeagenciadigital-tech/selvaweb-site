@@ -39,6 +39,17 @@ export default function ContactPage() {
               <Eyebrow index="02">Direto</Eyebrow>
               <ul className="mt-6 space-y-5">
                 <li>
+                  <p className="mono-label text-[10px] text-signal-dim">WhatsApp</p>
+                  <a
+                    href={site.whatsapp.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="display text-2xl uppercase text-lime transition-colors hover:text-lime-bright"
+                  >
+                    {site.whatsapp.label} ↗
+                  </a>
+                </li>
+                <li>
                   <p className="mono-label text-[10px] text-signal-dim">E-mail</p>
                   <a
                     href={`mailto:${site.email}`}
