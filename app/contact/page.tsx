@@ -3,6 +3,7 @@ import PageHero from "@/components/PageHero";
 import ContactForm from "@/components/ContactForm";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { site, faqs } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -44,9 +45,10 @@ export default function ContactPage() {
                     href={site.whatsapp.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="display text-2xl uppercase text-lime transition-colors hover:text-lime-bright"
+                    className="display inline-flex items-center gap-3 text-2xl uppercase text-lime transition-colors hover:text-lime-bright"
                   >
-                    {site.whatsapp.label} ↗
+                    <WhatsAppIcon className="h-7 w-7 shrink-0" />
+                    {site.whatsapp.label}
                   </a>
                 </li>
                 <li>
