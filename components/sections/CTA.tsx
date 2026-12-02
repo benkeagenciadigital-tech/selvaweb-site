@@ -37,6 +37,17 @@ export default function CTA() {
               </span>
             </Link>
             <a
+              href={site.whatsapp.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-3 rounded-[8px] border border-lime/60 px-9 py-4 text-sm font-semibold uppercase tracking-wide text-lime transition-all duration-300 hover:-translate-y-0.5 hover:border-lime hover:bg-lime/10"
+            >
+              {site.whatsapp.label}
+              <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
+                ↗
+              </span>
+            </a>
+            <a
               href={`mailto:${site.email}`}
               className="mono-label text-xs text-signal-dim transition-colors hover:text-lime"
             >
