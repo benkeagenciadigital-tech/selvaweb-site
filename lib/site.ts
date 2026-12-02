@@ -17,7 +17,7 @@ export const site = {
   email: "atendimento@selvaweb.com.br",
   phone: "+55 54 99438-4256",
   whatsapp: {
-    label: "Falar com Bruno",
+    label: "Falar com o Bruno da SELVA",
     href:
       "https://wa.me/5554994384256?text=" +
       encodeURIComponent("Oi Bruno! Vim pelo site da SELVA e quero meu site."),
