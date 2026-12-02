@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Reveal } from "@/components/ui/Reveal";
 import { site } from "@/lib/site";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 
 /* Fechamento: uma pergunta, em corpo de outdoor. */
 export default function CTA() {
@@ -42,10 +43,8 @@ export default function CTA() {
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 rounded-[8px] border border-lime/60 px-9 py-4 text-sm font-semibold uppercase tracking-wide text-lime transition-all duration-300 hover:-translate-y-0.5 hover:border-lime hover:bg-lime/10"
             >
+              <WhatsAppIcon className="h-5 w-5 shrink-0" />
               {site.whatsapp.label}
-              <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">
-                ↗
-              </span>
             </a>
             <a
               href={`mailto:${site.email}`}
